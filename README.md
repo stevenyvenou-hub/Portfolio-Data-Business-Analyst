@@ -1,11 +1,28 @@
 # Portfolio-Data-Business-Analyst
 Portfolio regroupant deux projets d'analyse de données et de Business Intelligence, combinant analyse métier, SQL, DAX et Power BI.
-
 **À propos**
 
 Ce portfolio présente des projets personnels réalisés dans le cadre du développement de mes compétences en Data Analytics et Business Intelligence.
 
 L'objectif est de démontrer ma capacité à exploiter des données, construire des indicateurs de performance, modéliser des données et concevoir des tableaux de bord interactifs répondant à des problématiques métier.
+
+Projet 1 : Analyse chaine d'approvisionnement et économique
+
+Projet 2 : Analyse bancaire
+
+**Apperçu du projet ChainSupply : ** 
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b2e2302e-bd0c-4092-82f4-3737a14398ae" />
+
+
+
+
+
+
+
+
+
+
 
 Compétences techniques
 
