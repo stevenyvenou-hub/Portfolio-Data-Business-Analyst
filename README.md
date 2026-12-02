@@ -27,7 +27,7 @@ Business Analysis : compréhension des besoins métier et définition des indica
 
 Analyse des performances logistiques et économiques d'une chaîne d'approvisionnement à partir d'un jeu de données transactionnelles.
 
-Objectifs :
+**Objectifs :**
 
 Analyser les volumes et l'évolution des commandes.
 
@@ -41,7 +41,7 @@ Technologies : SQL Server, SQL, Power BI, DAX.
 
 Projet en cours de réalisation.
 
-2. Banking Analytics
+**2. Banking Analytics**
 
 Projet d'analyse de données bancaires visant à explorer les performances et les indicateurs métier d'une activité bancaire.
 
