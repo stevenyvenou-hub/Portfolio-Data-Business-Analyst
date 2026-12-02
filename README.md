@@ -10,9 +10,10 @@ Projet 1 : Analyse chaine d'approvisionnement et économique
 
 Projet 2 : Analyse bancaire
 
-**Apperçu du projet ChainSupply : ** 
+**Apperçu du projet ChainSupply :**
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b2e2302e-bd0c-4092-82f4-3737a14398ae" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/128a699d-bf78-4ad2-bda2-f619938298bc" />
 
 
 
@@ -24,7 +25,7 @@ Projet 2 : Analyse bancaire
 
 
 
-Compétences techniques
+**Compétences techniques**
 
 SQL / SQL Server : interrogation, manipulation et structuration des données.
 
