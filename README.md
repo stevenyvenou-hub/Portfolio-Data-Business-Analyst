@@ -7,7 +7,7 @@ Ce portfolio présente des projets personnels réalisés dans le cadre du dével
 
 L'objectif est de démontrer ma capacité à exploiter des données, construire des indicateurs de performance, modéliser des données et concevoir des tableaux de bord interactifs répondant à des problématiques métier.
 
-Projet 1 : Analyse de la performance commerciale et logistique d'une chaîne de distribution
+**Projet 1 : Analyse de la performance commerciale et logistique d'une chaîne de distribution**
 
 **Apperçu du projet ChainSupply :**
 
