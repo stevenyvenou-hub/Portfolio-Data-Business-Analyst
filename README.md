@@ -11,7 +11,7 @@ L'objectif de ce portfolio est de démontrer ma capacité à exploiter des donn�
 
 <img width="1461" height="807" alt="image" src="https://github.com/user-attachments/assets/14d0aee9-f2ef-4d52-8d4b-8e893c71c238" />
 
-**Compétences techniques utilisées :  **
+**Compétences techniques utilisées:  **
 
 **Data Analytics & Business Intelligence**
 
