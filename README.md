@@ -7,21 +7,12 @@ Ce portfolio présente des projets personnels réalisés dans le cadre du dével
 
 L'objectif est de démontrer ma capacité à exploiter des données, construire des indicateurs de performance, modéliser des données et concevoir des tableaux de bord interactifs répondant à des problématiques métier.
 
-Projet 1 : Analyse chaine d'approvisionnement et économique
-
-Projet 2 : Analyse bancaire
+Projet 1 : Analyse de la performance commerciale et logistique d'une chaîne de distribution
 
 **Apperçu du projet ChainSupply :**
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b2e2302e-bd0c-4092-82f4-3737a14398ae" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/128a699d-bf78-4ad2-bda2-f619938298bc" />
-
-
-
-
-
-
-
 
 
 
