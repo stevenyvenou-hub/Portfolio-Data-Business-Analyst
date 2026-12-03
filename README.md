@@ -1,5 +1,6 @@
 # Portfolio-Data-Business-Analyst
 Portfolio regroupant deux projets d'analyse de données et de Business Intelligence, combinant analyse métier, SQL, DAX et Power BI.
+
 **À propos**
 
 Ce portfolio présente des projets personnels réalisés dans le cadre du développement de mes compétences en Data Analytics et Business Intelligence.
