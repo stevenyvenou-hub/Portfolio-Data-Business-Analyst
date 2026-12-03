@@ -12,6 +12,7 @@ Projet 1 : Analyse de la performance commerciale et logistique d'une chaîne de 
 **Apperçu du projet ChainSupply :**
 
 <img width="1460" height="807" alt="image" src="https://github.com/user-attachments/assets/2634ebb6-345a-4795-962e-ef1e2531440a" />
+
 <img width="1461" height="807" alt="image" src="https://github.com/user-attachments/assets/14d0aee9-f2ef-4d52-8d4b-8e893c71c238" />
 
 
