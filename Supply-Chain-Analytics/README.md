@@ -1,6 +1,8 @@
 # Supply Chain Analytics
 
 > [!NOTE]
+>Donc coila
+> :rocket:
 
 Analyse de la performance commerciale et logistique d'une chaîne de distribution
 
