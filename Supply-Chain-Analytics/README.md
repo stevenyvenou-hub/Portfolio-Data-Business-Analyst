@@ -5,6 +5,8 @@
 
 :rocket:
 
+:large_blue_circle:
+
 Analyse de la performance commerciale et logistique d'une chaîne de distribution
 
 **1. Présentation du projet**
@@ -20,6 +22,10 @@ Périmètre de l'analyse : le projet porte principalement sur la distribution de
 **2. Objectifs et problématiques métier**
 
 L'analyse s'articule autour de deux axes complémentaires : la performance logistique et la performance commerciale et économique.
+
+Les questions métiers ont été référencées et organisées dans un Backlog sur Jira. 
+
+CAPTURE D'ECRAN JIRA
 
 **Performance logistique**
 
@@ -50,21 +56,19 @@ Observe-t-on des différences de performance économique selon les marchés et l
 Approche analytique : les résultats permettent d'identifier des tendances et des associations entre indicateurs. Ils ne permettent pas, à eux seuls, de démontrer que les retards provoquent une baisse des ventes ou des bénéfices.
 
 **3. Source et description des données**
-
-Source du jeu de données
-
-DataCo Smart Supply Chain for Big Data Analysis
-
-Plateforme : Kaggle
+Le jeu de données utilisé est "DataCo Smart Supply Chain for Big Data Analysis", il a été téléchargé sur la plateforme Kaggle. 
 
 Lien : https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis
 
-Fichier principal : DataCoSupplyChainDataset.csv
+Le fichier utilisé "DataCoSupplyChainDataset.csv" regroupe 180 519 lignes pour 53 colonnes et couvre une période d'enregistrement allant de 2015 à 2018. 
 
-Nombre de lignes : 180 519
+**4. Traitement et mise en forme des données**
+**4.A. Import des données sur SQL serveur**
+**4.B. Nettoyage des données en SQL**
+**4.C. Import des données sur PowerBI et transformation via PowerQuerry**
+**4.D. Modélisation et DAX**
+**4.E. Création des Rapports sur PowerBI**
 
-Nombre de colonnes initiales : 53
-
-Période couverte : 2015–2018
+**5. Interprétation des données et réponse aux questions métiers**
 
 
