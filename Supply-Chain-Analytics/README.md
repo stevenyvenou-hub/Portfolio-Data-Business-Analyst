@@ -1,4 +1,6 @@
-> [!NOTE] # Supply Chain Analytics
+# Supply Chain Analytics
+
+> [!NOTE]
 
 Analyse de la performance commerciale et logistique d'une chaîne de distribution
 
