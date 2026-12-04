@@ -15,7 +15,7 @@ L'objectif de ce portfolio est de démontrer ma capacité à exploiter des donn�
 
 **Data Analytics & Business Intelligence**
 
-Structuration des besoins métiers.
+Structuration des besoins métiers via Jira.
 
 Exploration, analyse et interprétation des données.
 
