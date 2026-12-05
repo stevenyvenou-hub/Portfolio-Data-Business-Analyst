@@ -96,8 +96,48 @@ L'ensemble des colonnes est ensuite listé afin de permettre de choisir les donn
 
 :large_blue_circle: **4.B. Nettoyage des données en SQL**
 
+Les données qui permettront de répondre aux questions métiers et de structurer le modèle en étoile futur sur PowerBI sont sélectionnées et stockée dans une vue. 
+
+GO
+CREATE VIEW dbo.vw_SupplyChain_Analysis AS
+SELECT
+    [Order_Id],
+    [Order_Status],
+    [order_date_DateOrders],
+    [Delivery_Status],
+    [Late_delivery_risk],
+    [Days_for_shipping_real],
+    [Days_for_shipment_scheduled],
+    [shipping_date_DateOrders],
+    [Shipping_Mode],
+    [Category_Name],
+    [Department_Name],
+    [Product_Name],
+    [Order_Item_Quantity],
+    [Sales],
+    [Sales_per_customer],
+    [Order_Item_Total],
+    [Benefit_per_order],
+    [Order_Profit_Per_Order],
+    [Order_Item_Profit_Ratio],
+    [Market],
+    [Order_Region],
+    [Order_Country],
+    [Order_State],
+    [Customer_Segment]
+FROM dbo.[Raw_DataCoSupplyChainDataset];
+
+Le contenu de la table est contrôlé en observant les 10 premières lignes. 
+
+GO
+SELECT TOP (10) *
+FROM dbo.vw_SupplyChain_Analysis;
+
+<img width="1462" height="260" alt="image" src="https://github.com/user-attachments/assets/a31eb28c-a18d-48ee-ba2f-beb22e05250e" />
 
 :large_blue_circle: **4.C. Import des données sur PowerBI et transformation via PowerQuerry**
+
+
 
 :large_blue_circle: **4.D. Modélisation et DAX**
 
