@@ -22,49 +22,45 @@ Les questions métiers ont été référencées et organisées dans un Backlog s
 
 CAPTURE D'ECRAN JIRA
 
-**Performance logistique**
+:green_circle: **Performance logistique**
 
-Comment évoluent les volumes de commandes dans le temps ?
+- Comment évoluent les volumes de commandes dans le temps ?
+- Quels sont les délais de livraison réels par rapport aux délais prévus ?
+- Quelle est la fréquence des retards de livraison ?
+- Quels marchés et quelles régions présentent les taux de retard les plus élevés ?
+- Les performances de livraison varient-elles selon les modes de transport ?
+- Certaines catégories de produits sont-elles davantage associées aux retards ?
 
-Quels sont les délais de livraison réels par rapport aux délais prévus ?
+:green_circle: **Performance commerciale et économique**
 
-Quelle est la fréquence des retards de livraison ?
-
-Quels marchés et quelles régions présentent les taux de retard les plus élevés ?
-
-Les performances de livraison varient-elles selon les modes de transport ?
-
-Certaines catégories de produits sont-elles davantage associées aux retards ?
-
-**Performance commerciale et économique**
-
-Comment évoluent les ventes et les bénéfices ?
-
-Quels marchés et quelles catégories de produits contribuent le plus aux résultats économiques ?
-
-Quelle est la marge bénéficiaire globale ?
-
-Comment se répartissent les commandes entre les différents modes de transport selon les marchés ?
-
-Observe-t-on des différences de performance économique selon les marchés et les catégories de produits ?
+- Quel est le montant du chiffre d'affaire ? 
+- Quelle est la marge bénéficiaire globale ?
+- Quels marchés et quelles catégories de produits contribuent le plus aux résultats économiques ?
+- Comment se répartissent les commandes entre les différents modes de transport selon les marchés ?
+- Observe-t-on des différences de performance économique selon les marchés et les catégories de produits ?
 
 Approche analytique : les résultats permettent d'identifier des tendances et des associations entre indicateurs. Ils ne permettent pas, à eux seuls, de démontrer que les retards provoquent une baisse des ventes ou des bénéfices.
 
-**3. Source et description des données**
+:large_blue_circle: **3. Source et description des données**
 Le jeu de données utilisé est "DataCo Smart Supply Chain for Big Data Analysis", il a été téléchargé sur la plateforme Kaggle. 
 
 Lien : https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis
 
 Le fichier utilisé "DataCoSupplyChainDataset.csv" regroupe 180 519 lignes pour 53 colonnes et couvre une période d'enregistrement allant de 2015 à 2018. 
 
-**4. Traitement et mise en forme des données**
-**4.A. Import des données sur SQL serveur**
-**4.B. Nettoyage des données en SQL**
-**4.C. Import des données sur PowerBI et transformation via PowerQuerry**
-**4.D. Modélisation et DAX**
-**4.E. Création des Rapports sur PowerBI**
+:large_blue_circle: **4. Traitement et mise en forme des données**
 
-**5. Interprétation des données et réponse aux questions métiers**
+:large_blue_circle: **4.A. Import des données sur SQL serveur**
+
+:large_blue_circle: **4.B. Nettoyage des données en SQL**
+
+:large_blue_circle: **4.C. Import des données sur PowerBI et transformation via PowerQuerry**
+
+:large_blue_circle: **4.D. Modélisation et DAX**
+
+:large_blue_circle: **4.E. Création des Rapports sur PowerBI**
+
+:large_blue_circle: **5. Interprétation des données et réponse aux questions métiers**
 
 
 > [!NOTE]
