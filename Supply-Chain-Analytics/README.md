@@ -67,7 +67,7 @@ Les données comportant des valeurs nulles, il est nécessaire de cocher "autori
 
 L'importation des tables est ensuite contrôlée : 
 
-:large_yellow_circle: USE SupplyChain_Analysis;\
+:yellow_circle: USE SupplyChain_Analysis;\
 GO
 
 :large_yellow_circle: SELECT\
