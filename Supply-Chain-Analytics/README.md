@@ -50,7 +50,11 @@ Le fichier utilisé "DataCoSupplyChainDataset.csv" regroupe 180 519 lignes pour 
 
 :large_blue_circle: **4. Traitement et mise en forme des données**
 
-:large_blue_circle: **4.A. Import des données sur SQL serveur**
+Afin de répondre aux problématiques métiers les données vont être importées, visualisées et transformées sur SQL serveur puis importées sur PowerBI afin d'être analysées, modélisées et mises en forme sous forme de rapport visuel et interactif. 
+
+:large_blue_circle: **4.A. Import et visualisation des données sur SQL serveur**
+
+Tout commence avec le chargement du jeu de données téléchargé sur SQL serveur. 
 
 :large_blue_circle: **4.B. Nettoyage des données en SQL**
 
