@@ -54,7 +54,16 @@ Afin de répondre aux problématiques métiers les données vont être importée
 
 :large_blue_circle: **4.A. Import et visualisation des données sur SQL serveur**
 
-Tout commence avec le chargement du jeu de données téléchargé sur SQL serveur. 
+Tout commence avec la création d'une nouvelle base de donnée dans SQL serveur. 
+
+<img width="723" height="255" alt="image" src="https://github.com/user-attachments/assets/7e814a04-4c04-42ed-b0b2-5243fdac8d95" />
+
+Après avoir tenu compte de l'aperçu des données, le fichiers de données "DataCoSupplyChainDataset" au format csv est ensuite importé dans notre nouvelle base de données intitulée : "SupplyChain_Analysis".
+
+<img width="821" height="747" alt="image" src="https://github.com/user-attachments/assets/da45b241-c40c-4535-bab6-7df710650498" />
+
+
+
 
 :large_blue_circle: **4.B. Nettoyage des données en SQL**
 
