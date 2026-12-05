@@ -1,27 +1,22 @@
-# Supply Chain Analytics
+# Analyse de la performance commerciale et logistique d'une chaîne de distribution
 
-> [!NOTE]
->Donc coila
+:large_blue_circle: **1. Présentation du projet**
 
-:rocket:
+Ce projet consiste à analyser et présenter les performances commerciales et logistiques d'une chaîne de distribution à partir du jeu de données DataCo Smart Supply Chain.
 
-:large_blue_circle:
+L'objectif est de transformer des données transactionnelles brutes en indicateurs de performance permettant d'étudier les modes de transport, les volumes de commandes, les délais de livraison ainsi que les résultats économiques.
 
-Analyse de la performance commerciale et logistique d'une chaîne de distribution
+Périmètre de l'analyse : le projet porte principalement sur la distribution des produits vendus, depuis leurs commandes jusqu'à leurs livraisons aux clients. Il ne couvre pas directement les approvisionnements fournisseurs ou la gestion des stocks.
 
-**1. Présentation du projet**
+Les outils utilisés pour ce projet sont : 
 
-Ce projet consiste à analyser les performances commerciales et logistiques d'une activité de distribution à partir du jeu de données DataCo Smart Supply Chain.
+- Jira : Pour la création d'un Backlog référençant et structurant les questions métiers
+- SQL serveur : Pour la visualisation, la transformation et le nettoyage des données
+- PowerBI Desktop : Pour la modélisation des données, la création d'indicateurs DAX et la création de rapports intéractifs
 
-L'objectif est de transformer des données transactionnelles brutes en indicateurs de performance permettant d'étudier les volumes de commandes, les délais de livraison, les modes de transport ainsi que les résultats économiques.
+:large_blue_circle: **2. Objectifs et problématiques métier**
 
-Le projet mobilise SQL Server pour l'exploitation et la structuration des données, puis Power BI pour la modélisation analytique, la création d'indicateurs DAX et la conception de tableaux de bord interactifs.
-
-Périmètre de l'analyse : le projet porte principalement sur la distribution des produits vendus, depuis les commandes jusqu'à leur livraison aux clients. Il ne couvre pas directement les approvisionnements fournisseurs ou la gestion des stocks.
-
-**2. Objectifs et problématiques métier**
-
-L'analyse s'articule autour de deux axes complémentaires : la performance logistique et la performance commerciale et économique.
+L'analyse s'articule autour de deux axes complémentaires : caractériser la performance logistique et la performance économique.
 
 Les questions métiers ont été référencées et organisées dans un Backlog sur Jira. 
 
@@ -72,3 +67,7 @@ Le fichier utilisé "DataCoSupplyChainDataset.csv" regroupe 180 519 lignes pour 
 **5. Interprétation des données et réponse aux questions métiers**
 
 
+> [!NOTE]
+>Donc coila
+
+:rocket:
