@@ -144,6 +144,8 @@ A présent, les données sont importées sur PowerBI via connexion avec SQL serv
 
 :large_blue_circle: **4.D. Modélisation et DAX**
 
+Les tables de dimensions sont reliées à la table de faits avec des relations à sens unique de dimension à fait en 1 à plusieurs *
+
 <img width="1166" height="818" alt="image" src="https://github.com/user-attachments/assets/6a8994af-e0aa-42df-aed2-76d3efa53bb3" />
 
 
