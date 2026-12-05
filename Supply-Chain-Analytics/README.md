@@ -67,10 +67,10 @@ Les données comportant des valeurs nulles, il est nécessaire de cocher "autori
 
 L'importation des tables est ensuite contrôlée : 
 
-USE SupplyChain_Analysis;\
+:large_yellow_circle: USE SupplyChain_Analysis;\
 GO
 
-SELECT\
+:large_yellow_circle: SELECT\
 TABLE_SCHEMA,\
 TABLE_NAME\
 FROM INFORMATION_SCHEMA.TABLES\
@@ -80,12 +80,12 @@ WHERE TABLE_TYPE = 'BASE TABLE';
 
 Le contenu de la table pour les 10 premières lignes est également observé pour contrôler la bonne importation de la table.
 
-SELECT TOP (10) *\
+:large_yellow_circle: SELECT TOP (10) *\
 FROM dbo.[Raw_DataCoSupplyChainDataset];
 
 <img width="1458" height="262" alt="image" src="https://github.com/user-attachments/assets/cb45bf98-e6f3-466c-9e73-38d0cf45fc55" />
 
-SELECT COLUMN_NAME\
+:large_yellow_circle: SELECT COLUMN_NAME\
 FROM INFORMATION_SCHEMA.COLUMNS\
 WHERE TABLE_NAME = 'Raw_DataCoSupplyChainDataset'\
 ORDER BY ORDINAL_POSITION;
@@ -98,7 +98,7 @@ L'ensemble des colonnes est ensuite listé afin de permettre de choisir les donn
 
 Les données qui permettront de répondre aux questions métiers et de structurer le modèle en étoile futur sur PowerBI sont sélectionnées et stockée dans une vue. 
 
-GO\
+:large_yellow_circle: GO\
 CREATE VIEW dbo.vw_SupplyChain_Analysis AS\
 SELECT\
     [Order_Id],\
@@ -129,7 +129,7 @@ FROM dbo.[Raw_DataCoSupplyChainDataset];
 
 Le contenu de la table est contrôlé en observant les 10 premières lignes. 
 
-GO\
+:large_yellow_circle: GO\
 SELECT TOP (10) *\
 FROM dbo.vw_SupplyChain_Analysis;
 
