@@ -80,14 +80,14 @@ WHERE TABLE_TYPE = 'BASE TABLE';
 
 Le contenu de la table pour les 10 premières lignes est également observé pour contrôler la bonne importation de la table.
 
-SELECT TOP (10) *
+SELECT TOP (10) *\
 FROM dbo.[Raw_DataCoSupplyChainDataset];
 
 <img width="1458" height="262" alt="image" src="https://github.com/user-attachments/assets/cb45bf98-e6f3-466c-9e73-38d0cf45fc55" />
 
-SELECT COLUMN_NAME
-FROM INFORMATION_SCHEMA.COLUMNS
-WHERE TABLE_NAME = 'Raw_DataCoSupplyChainDataset'
+SELECT COLUMN_NAME\
+FROM INFORMATION_SCHEMA.COLUMNS\
+WHERE TABLE_NAME = 'Raw_DataCoSupplyChainDataset'\
 ORDER BY ORDINAL_POSITION;
 
 <img width="1462" height="439" alt="image" src="https://github.com/user-attachments/assets/5849c0ff-a643-4902-bbef-34f57b996e09" />
@@ -98,39 +98,39 @@ L'ensemble des colonnes est ensuite listé afin de permettre de choisir les donn
 
 Les données qui permettront de répondre aux questions métiers et de structurer le modèle en étoile futur sur PowerBI sont sélectionnées et stockée dans une vue. 
 
-GO
-CREATE VIEW dbo.vw_SupplyChain_Analysis AS
-SELECT
-    [Order_Id],
-    [Order_Status],
-    [order_date_DateOrders],
-    [Delivery_Status],
-    [Late_delivery_risk],
-    [Days_for_shipping_real],
-    [Days_for_shipment_scheduled],
-    [shipping_date_DateOrders],
-    [Shipping_Mode],
-    [Category_Name],
-    [Department_Name],
-    [Product_Name],
-    [Order_Item_Quantity],
-    [Sales],
-    [Sales_per_customer],
-    [Order_Item_Total],
-    [Benefit_per_order],
-    [Order_Profit_Per_Order],
-    [Order_Item_Profit_Ratio],
-    [Market],
-    [Order_Region],
-    [Order_Country],
-    [Order_State],
-    [Customer_Segment]
+GO\
+CREATE VIEW dbo.vw_SupplyChain_Analysis AS\
+SELECT\
+    [Order_Id],\
+    [Order_Status],\
+    [order_date_DateOrders],\
+    [Delivery_Status],\
+    [Late_delivery_risk],\
+    [Days_for_shipping_real],\
+    [Days_for_shipment_scheduled],\
+    [shipping_date_DateOrders],\
+    [Shipping_Mode],\
+    [Category_Name],\
+    [Department_Name],\
+    [Product_Name],\
+    [Order_Item_Quantity],\
+    [Sales],\
+    [Sales_per_customer],\
+    [Order_Item_Total],\
+    [Benefit_per_order],\
+    [Order_Profit_Per_Order],\
+    [Order_Item_Profit_Ratio],\
+    [Market],\
+    [Order_Region],\
+    [Order_Country],\
+    [Order_State],\
+    [Customer_Segment]\
 FROM dbo.[Raw_DataCoSupplyChainDataset];
 
 Le contenu de la table est contrôlé en observant les 10 premières lignes. 
 
-GO
-SELECT TOP (10) *
+GO\
+SELECT TOP (10) *\
 FROM dbo.vw_SupplyChain_Analysis;
 
 <img width="1462" height="260" alt="image" src="https://github.com/user-attachments/assets/a31eb28c-a18d-48ee-ba2f-beb22e05250e" />
