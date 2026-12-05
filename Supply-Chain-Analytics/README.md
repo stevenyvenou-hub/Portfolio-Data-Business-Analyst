@@ -1,4 +1,4 @@
-# Analyse de la performance commerciale et logistique d'une chaîne de distribution
+# Analyse de la performance commerciale et logistique d'une chaîne de distribution - SupplyChainAnalysis
 
 :large_blue_circle: **1. Présentation du projet**
 
