@@ -137,9 +137,15 @@ FROM dbo.vw_SupplyChain_Analysis;
 
 :large_blue_circle: **4.C. Import des données sur PowerBI et transformation via PowerQuerry**
 
+A présent, les données sont importées sur PowerBI via connexion avec SQL serveur. 
+
+<img width="1501" height="875" alt="image" src="https://github.com/user-attachments/assets/e899dd93-66dc-46c6-8700-6552f90659d1" />
 
 
 :large_blue_circle: **4.D. Modélisation et DAX**
+
+<img width="1166" height="818" alt="image" src="https://github.com/user-attachments/assets/6a8994af-e0aa-42df-aed2-76d3efa53bb3" />
+
 
 :large_blue_circle: **4.E. Création des Rapports sur PowerBI**
 
