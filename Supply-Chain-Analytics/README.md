@@ -67,13 +67,13 @@ Les données comportant des valeurs nulles, il est nécessaire de cocher "autori
 
 L'importation des tables est ensuite contrôlée : 
 
-USE SupplyChain_Analysis;
+USE SupplyChain_Analysis;\
 GO
 
-SELECT
-TABLE_SCHEMA,
-TABLE_NAME
-FROM INFORMATION_SCHEMA.TABLES
+SELECT\
+TABLE_SCHEMA,\
+TABLE_NAME\
+FROM INFORMATION_SCHEMA.TABLES\
 WHERE TABLE_TYPE = 'BASE TABLE';
 
 <img width="1459" height="132" alt="image" src="https://github.com/user-attachments/assets/caa9e4b6-67e4-47df-89e2-499c5d2328d5" />
