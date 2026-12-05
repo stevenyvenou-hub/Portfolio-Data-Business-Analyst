@@ -61,12 +61,41 @@ Tout commence avec la création d'une nouvelle base de donnée dans SQL serveur.
 
 Après avoir tenu compte de l'aperçu des données, les fichiers de données "DataCoSupplyChainDataset" , "DataCoSupplyChainDataset" , "tokenized_access_logs" au format csv sont ensuite importés dans notre nouvelle base de données intitulée : "SupplyChain_Analysis".
 
-Les données 
+Les données comportant des valeurs nulles, il est nécessaire de cocher "autoriser les valeurs nulles". 
 
 <img width="821" height="747" alt="image" src="https://github.com/user-attachments/assets/da45b241-c40c-4535-bab6-7df710650498" />
 
+L'importation des tables est ensuite contrôlée : 
+
+USE SupplyChain_Analysis;
+GO
+
+SELECT
+TABLE_SCHEMA,
+TABLE_NAME
+FROM INFORMATION_SCHEMA.TABLES
+WHERE TABLE_TYPE = 'BASE TABLE';
+
+<img width="1459" height="132" alt="image" src="https://github.com/user-attachments/assets/caa9e4b6-67e4-47df-89e2-499c5d2328d5" />
+
+Le contenu de la table pour les 10 premières lignes est également observé pour contrôler la bonne importation de la table.
+
+SELECT TOP (10) *
+FROM dbo.[Raw_DataCoSupplyChainDataset];
+
+<img width="1458" height="262" alt="image" src="https://github.com/user-attachments/assets/cb45bf98-e6f3-466c-9e73-38d0cf45fc55" />
+
+SELECT COLUMN_NAME
+FROM INFORMATION_SCHEMA.COLUMNS
+WHERE TABLE_NAME = 'Raw_DataCoSupplyChainDataset'
+ORDER BY ORDINAL_POSITION;
+
+<img width="1462" height="439" alt="image" src="https://github.com/user-attachments/assets/5849c0ff-a643-4902-bbef-34f57b996e09" />
+
+L'ensemble des colonnes est ensuite listé afin de permettre de choisir les données qui permettront de répondre aux questions métiers. 
 
 :large_blue_circle: **4.B. Nettoyage des données en SQL**
+
 
 :large_blue_circle: **4.C. Import des données sur PowerBI et transformation via PowerQuerry**
 
