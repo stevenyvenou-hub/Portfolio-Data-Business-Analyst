@@ -11,8 +11,8 @@ Périmètre de l'analyse : le projet porte principalement sur la distribution de
 Les outils utilisés pour ce projet sont : 
 
 - Jira : Pour la création d'un Backlog référençant et structurant les questions métiers
-- SQL serveur : Pour la visualisation, la transformation et le nettoyage des données
-- PowerBI Desktop : Pour la modélisation des données, la création d'indicateurs DAX et la création de rapports intéractifs
+- SQL server : Pour la visualisation, la transformation et le nettoyage des données
+- Power BI Desktop : Pour la modélisation des données, la création d'indicateurs DAX et la création de rapports intéractifs
 
 :large_blue_circle: **2. Objectifs et problématiques métier**
 
@@ -33,7 +33,7 @@ CAPTURE D'ECRAN JIRA
 
 :green_circle: **Performance commerciale et économique**
 
-- Quel est le montant du chiffre d'affaire ? 
+- Quel est le montant du chiffre d'affaires ? 
 - Quelle est la marge bénéficiaire globale ?
 - Quels marchés et quelles catégories de produits contribuent le plus aux résultats économiques ?
 - Comment se répartissent les commandes entre les différents modes de transport selon les marchés ?
@@ -50,16 +50,20 @@ Le fichier utilisé "DataCoSupplyChainDataset.csv" regroupe 180 519 lignes pour 
 
 :large_blue_circle: **4. Traitement et mise en forme des données**
 
-Afin de répondre aux problématiques métiers les données vont être importées, visualisées et transformées sur SQL serveur puis importées sur PowerBI afin d'être analysées, modélisées et mises en forme sous forme de rapport visuel et interactif. 
+Afin de répondre aux problématiques métier définies en amont, les données sont importées et explorées dans SQL Server. 
 
-:large_blue_circle: **4.A. Import et visualisation des données sur SQL serveur**
+Une première sélection des variables pertinentes est réalisée, avant leur exploitation dans Power BI.
 
-Tout commence avec la création d'une nouvelle base de donnée dans SQL serveur. 
+Les données sont ensuite préparées et structurées pour permettre la création d'un modèle de données en étoile, le développement d'indicateurs DAX et la conception de rapports interactifs.
+
+:large_blue_circle: **4.A. Import et visualisation des données sur SQL server**
+
+Tout commence avec la création d'une nouvelle base de donnée dans SQL server. 
 
 <img width="723" height="255" alt="image" src="https://github.com/user-attachments/assets/7e814a04-4c04-42ed-b0b2-5243fdac8d95" />
 
 
-Après avoir tenu compte de l'aperçu des données, les fichiers de données "DataCoSupplyChainDataset" , "DataCoSupplyChainDataset" , "tokenized_access_logs" au format csv sont ensuite importés dans notre nouvelle base de données intitulée : "SupplyChain_Analysis".
+Après avoir tenu compte de l'aperçu des données, les fichiers de données "DataCoSupplyChainDataset" , "DescriptionDataCoSupplyChain" , "tokenized_access_logs" au format csv sont ensuite importés dans notre nouvelle base de données intitulée : "SupplyChain_Analysis".
 
 Les données comportant des valeurs nulles, il est nécessaire de cocher "autoriser les valeurs nulles". 
 
@@ -94,9 +98,9 @@ ORDER BY ORDINAL_POSITION;
 
 L'ensemble des colonnes est ensuite listé afin de permettre de choisir les données qui permettront de répondre aux questions métiers. 
 
-:large_blue_circle: **4.B. Nettoyage des données en SQL**
+:large_blue_circle: **4.B. Sélection et préparation des données en SQL**
 
-Les données qui permettront de répondre aux questions métiers et de structurer le modèle en étoile futur sur PowerBI sont sélectionnées et stockée dans une vue. 
+Les données qui permettront de répondre aux questions métiers et de structurer le modèle en étoile futur sur Power BI sont sélectionnées et stockées dans une vue. 
 
 :yellow_circle: GO\
 CREATE VIEW dbo.vw_SupplyChain_Analysis AS\
@@ -135,9 +139,9 @@ FROM dbo.vw_SupplyChain_Analysis;
 
 <img width="1462" height="260" alt="image" src="https://github.com/user-attachments/assets/a31eb28c-a18d-48ee-ba2f-beb22e05250e" />
 
-:large_blue_circle: **4.C. Import des données sur PowerBI et transformation via PowerQuerry**
+:large_blue_circle: **4.C. Import des données sur Power BI et transformation via Power Query**
 
-A présent, les données sont importées sur PowerBI via connexion avec SQL serveur. 
+A présent, les données sont importées sur Power BI via connexion avec SQL server. 
 
 <img width="1501" height="875" alt="image" src="https://github.com/user-attachments/assets/e899dd93-66dc-46c6-8700-6552f90659d1" />
 
@@ -150,6 +154,8 @@ Les tables de dimensions sont reliées à la table de faits avec des relations �
 
 
 :large_blue_circle: **4.E. Création des Rapports sur PowerBI**
+
+:large_blue_circle: **4.F. Harmonisation linguistique du rapport**
 
 :large_blue_circle: **5. Interprétation des données et réponse aux questions métiers**
 
