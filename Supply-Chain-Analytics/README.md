@@ -156,15 +156,15 @@ Cette étape permet de vérifier les types de données et de réaliser les trans
 
 :large_blue_circle: **4.D. Modélisation et DAX**
 
-Les données sont organisées selon un modèle en étoile composé d'une table de faits Fact_Ventes et de plusieurs tables de dimensions :
+Les données sont organisées selon un modèle en étoile composé d'une table de faits Faits_Ventes et de plusieurs tables de dimensions :
 
-DIM_Date
+Dim_Date
 
-DIM_Product
+Dim_Produits
 
-DIM_Customer
+Dim_Clients
 
-DIM_Géographie
+Dim_Géographie
 
 Les dimensions sont reliées à la table de faits par des relations de type un-à-plusieurs (1:*), avec un sens de filtrage unique des dimensions vers la table de faits.
 
@@ -173,9 +173,6 @@ Cette modélisation facilite l'analyse des données selon différentes perspecti
 Des mesures DAX sont ensuite créées afin de calculer les principaux indicateurs de performance (KPI), notamment le chiffre d'affaires, le bénéfice total, la marge bénéficiaire, les délais moyens de livraison et le taux de retard.
 
 <img width="1169" height="801" alt="image" src="https://github.com/user-attachments/assets/5f220e97-395a-4fdf-8040-09a7dea7593c" />
-
-
-<img width="1166" height="818" alt="image" src="https://github.com/user-attachments/assets/6a8994af-e0aa-42df-aed2-76d3efa53bb3" />
 
 
 :large_blue_circle: **4.E. Création des Rapports sur PowerBI**
