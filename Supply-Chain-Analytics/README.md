@@ -20,7 +20,17 @@ L'analyse s'articule autour de deux axes complémentaires : caractériser la per
 
 Les questions métiers ont été référencées et organisées dans un Backlog sur Jira. 
 
-CAPTURE D'ECRAN JIRA
+<img width="1549" height="626" alt="image" src="https://github.com/user-attachments/assets/ca8986cb-fed5-47d0-a228-e6a71ecb0fc1" />
+
+Les problématiques métiers ont été structurées sous la forme de 2 "EPICS" intitulés "Analyse de la performance logistique" et "Analyse de la performance commerciale et économique".
+
+Au sein d'un EPIC, les problématiques métiers sont référencées sous la forme de tickets : 
+
+<img width="950" height="600" alt="image" src="https://github.com/user-attachments/assets/04e15f7c-596e-4ded-96d5-c0dcbf98670f" />
+
+Voici la construction d'un ticket qui comprend la description et les critères d"adaptation afin de répondre à la problématique métier posée : 
+
+<img width="954" height="366" alt="image" src="https://github.com/user-attachments/assets/cdf2df8a-858d-4acc-b98c-5d0d8e636fa1" />
 
 :green_circle: **Performance logistique**
 
