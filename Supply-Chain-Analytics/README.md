@@ -58,14 +58,14 @@ Les données sont ensuite préparées et structurées pour permettre la créatio
 
 :large_blue_circle: **4.A. Import et visualisation des données sur SQL server**
 
-Tout commence avec la création d'une nouvelle base de donnée dans SQL server. 
+La première étape consiste à créer une base de données dédiée au projet dans SQL Server, intitulée SupplyChain_Analysis.
 
 <img width="723" height="255" alt="image" src="https://github.com/user-attachments/assets/7e814a04-4c04-42ed-b0b2-5243fdac8d95" />
 
 
 Après avoir tenu compte de l'aperçu des données, les fichiers de données "DataCoSupplyChainDataset" , "DescriptionDataCoSupplyChain" , "tokenized_access_logs" au format csv sont ensuite importés dans notre nouvelle base de données intitulée : "SupplyChain_Analysis".
 
-Les données comportant des valeurs nulles, il est nécessaire de cocher "autoriser les valeurs nulles". 
+Les colonnes pouvant contenir des valeurs nulles sont configurées pour les autoriser lors de l'importation. Cette configuration permet de conserver les enregistrements incomplets afin de pouvoir les examiner et décider de leur traitement au cours de l'analyse.
 
 <img width="821" height="747" alt="image" src="https://github.com/user-attachments/assets/da45b241-c40c-4535-bab6-7df710650498" />
 
@@ -96,11 +96,15 @@ ORDER BY ORDINAL_POSITION;
 
 <img width="1462" height="439" alt="image" src="https://github.com/user-attachments/assets/5849c0ff-a643-4902-bbef-34f57b996e09" />
 
-L'ensemble des colonnes est ensuite listé afin de permettre de choisir les données qui permettront de répondre aux questions métiers. 
+L'ensemble des colonnes est ensuite listé afin de permettre de choisir les données qui permettront de répondre aux problématiques métiers. 
 
 :large_blue_circle: **4.B. Sélection et préparation des données en SQL**
 
-Les données qui permettront de répondre aux questions métiers et de structurer le modèle en étoile futur sur Power BI sont sélectionnées et stockées dans une vue. 
+Afin de faciliter l'exploitation des données dans Power BI, une vue SQL est créée à partir de la table brute Raw_DataCoSupplyChainDataset.
+
+Cette vue regroupe les variables nécessaires aux analyses commerciales et logistiques, c'est à dire les informations relatives aux commandes, délais de livraison, modes de transport, produits, données géographiques et indicateurs économiques.
+
+Cette étape permet de disposer d'une source de données structurée et ciblée pour la suite du projet, tout en conservant la table brute comme référence.
 
 :yellow_circle: GO\
 CREATE VIEW dbo.vw_SupplyChain_Analysis AS\
@@ -141,14 +145,35 @@ FROM dbo.vw_SupplyChain_Analysis;
 
 :large_blue_circle: **4.C. Import des données sur Power BI et transformation via Power Query**
 
-A présent, les données sont importées sur Power BI via connexion avec SQL server. 
+La vue vw_SupplyChain_Analysis est ensuite importée dans Power BI Desktop via une connexion à SQL Server.
+
+Power Query est utilisé pour examiner et préparer les données avant leur chargement dans le modèle analytique.
+
+Cette étape permet de vérifier les types de données et de réaliser les transformations nécessaires à leur exploitation dans Power BI.
 
 <img width="1501" height="875" alt="image" src="https://github.com/user-attachments/assets/e899dd93-66dc-46c6-8700-6552f90659d1" />
 
 
 :large_blue_circle: **4.D. Modélisation et DAX**
 
-Les tables de dimensions sont reliées à la table de faits avec des relations à sens unique de dimension à fait en 1 à plusieurs *
+Les données sont organisées selon un modèle en étoile composé d'une table de faits Fact_Ventes et de plusieurs tables de dimensions :
+
+DIM_Date
+
+DIM_Product
+
+DIM_Customer
+
+DIM_Géographie
+
+Les dimensions sont reliées à la table de faits par des relations de type un-à-plusieurs (1:*), avec un sens de filtrage unique des dimensions vers la table de faits.
+
+Cette modélisation facilite l'analyse des données selon différentes perspectives : temporelle, géographique, commerciale et logistique.
+
+Des mesures DAX sont ensuite créées afin de calculer les principaux indicateurs de performance (KPI), notamment le chiffre d'affaires, le bénéfice total, la marge bénéficiaire, les délais moyens de livraison et le taux de retard.
+
+<img width="1169" height="801" alt="image" src="https://github.com/user-attachments/assets/5f220e97-395a-4fdf-8040-09a7dea7593c" />
+
 
 <img width="1166" height="818" alt="image" src="https://github.com/user-attachments/assets/6a8994af-e0aa-42df-aed2-76d3efa53bb3" />
 
