@@ -7,9 +7,11 @@ L'objectif de ce portfolio est de démontrer ma capacité à exploiter des donn�
 
 **Aperçu du projet Supply Chain Analytics :**
 
-<img width="1460" height="807" alt="image" src="https://github.com/user-attachments/assets/2634ebb6-345a-4795-962e-ef1e2531440a" />
+<img width="1447" height="813" alt="image" src="https://github.com/user-attachments/assets/8ab1afda-9dd1-43ab-8f2d-7a74fd589a0f" />
 
-<img width="1461" height="807" alt="image" src="https://github.com/user-attachments/assets/14d0aee9-f2ef-4d52-8d4b-8e893c71c238" />
+
+<img width="1444" height="809" alt="image" src="https://github.com/user-attachments/assets/ba692a46-7ff7-4384-a40b-d9870209a68e" />
+
 
 **Compétences techniques utilisées**
 
