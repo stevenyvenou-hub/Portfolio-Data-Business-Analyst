@@ -186,6 +186,21 @@ La table Dim_Date est créée directement en DAX à l'aide des fonctions CALENDA
 
 Une plage de dates allant du 1er janvier 2015 au 31 décembre 2018 est définie. La table est ensuite amendée avec plusieurs attributs temporels : année, trimestre, numéro du mois, nom du mois, année-mois et jour de la semaine.
 
+:yellow_circle: DIM_Date = 
+ADDCOLUMNS(
+    CALENDAR(
+        DATE(2015, 1, 1),
+        DATE(2018, 12, 31)
+    ),
+    "Annee", YEAR([Date]),
+    "Trimestre", "T" & FORMAT([Date], "Q"),
+    "Mois_Numero", MONTH([Date]),
+    "Mois", FORMAT([Date], "MMMM"),
+    "Annee_Mois", FORMAT([Date], "YYYY-MM"),
+    "Jour", DAY([Date]),
+    "Jour_Semaine", FORMAT([Date], "DDDD")
+)
+
 Cette dimension permet d'analyser l'évolution des indicateurs selon différentes granularités temporelles.
 
 **Mise en place des relations**
@@ -202,19 +217,19 @@ Le modèle relationnel crée sur Power Bi est le suivant :
 
 Des mesures DAX sont ensuite développées pour répondre aux problématiques métier. Elles permettent notamment de calculer :
 
-:rocket: - Le nombre de commandes : Nombre de commandes = DISTINCTCOUNT(Faits_Ventes[Order_Id])
+:yellow_circle: Le nombre de commandes : Nombre de commandes = DISTINCTCOUNT(Faits_Ventes[Order_Id])
   
-:rocket: - Le nombre de commandes en retard : Nombre de commandes en retard = CALCULATE(DISTINCTCOUNT(Faits_Ventes[Order_Id]),FILTER(Faits_Ventes, Faits_Ventes[Days_for_shipping_real] > Faits_Ventes[Days_for_shipment_scheduled]))
+:yellow_circle: Le nombre de commandes en retard : Nombre de commandes en retard = CALCULATE(DISTINCTCOUNT(Faits_Ventes[Order_Id]),FILTER(Faits_Ventes, Faits_Ventes[Days_for_shipping_real] > Faits_Ventes[Days_for_shipment_scheduled]))
   
-:rocket: - Le chiffre d'affaires : Chiffre d'affaire total = SUM(Faits_Ventes[Sales])
+:yellow_circle: Le chiffre d'affaires : Chiffre d'affaire total = SUM(Faits_Ventes[Sales])
 
-- Le bénéfice total
-- La marge bénéficiaire
-- Les délais moyens de livraison
-- Le taux de retard
+:yellow_circle: Le bénéfice total : Bénéfice total = SUM(Faits_Ventes[Benefit_per_order])
 
+:yellow_circle: La marge bénéficiaire : Marge bénéficiaire = DIVIDE([Bénéfice total],[Chiffre d'affaire total])
 
+:yellow_circle: Les délais moyens de livraison : Delai réel moyen = AVERAGE(Faits_Ventes[Days_for_shipping_real])
 
+:yellow_circle: Le taux de retard : Taux de retard = DIVIDE(CALCULATE(COUNTROWS(Faits_Ventes), FILTER(Faits_Ventes, Faits_Ventes[Days_for_shipping_real] > Faits_Ventes[Days_for_shipment_scheduled])), COUNTROWS(Faits_Ventes))
 
 :large_blue_circle: **4.E. Création des Rapports sur PowerBI**
 
