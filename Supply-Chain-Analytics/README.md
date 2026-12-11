@@ -321,3 +321,62 @@ Cette approche permet d'obtenir des rapports majoritairement francophones tout e
 
 :large_blue_circle: **5. Interprétation des données et réponse aux questions métiers**
 
+**5.A. Analyse de la performance logistique**
+
+**Évolution des volumes de commandes**
+
+Le suivi mensuel montre une activité relativement régulière sur une grande partie de la période étudiée, avec des fluctuations du nombre de commandes et de commandes en retard. Les deux indicateurs permettent de suivre conjointement l'évolution de l'activité et celle des retards.
+
+**Comparaison des délais réels et prévus**
+
+Le délai moyen réel de livraison est de 3,50 jours, contre 2,93 jours prévus. L'écart moyen est donc de 0,57 jour, ce qui indique que les délais observés sont globalement supérieurs aux délais prévus.
+
+**Fréquence des retards**
+
+Le taux de retard affiché est de 57 %. Cet indicateur correspond à la proportion de lignes de commande dont le délai réel dépasse le délai prévu. Il permet de mesurer la fréquence des retards à l'échelle des lignes de commande, et non des commandes distinctes.
+
+**Analyse des performances selon les modes d'expédition**
+
+Les délais moyens varient selon les modes d'expédition. Les graphiques permettent de comparer les délais réels et prévus, ainsi que les volumes de commandes et de commandes en retard pour chaque mode. Ces résultats mettent en évidence des différences de fonctionnement entre les modes d'expédition, mais les volumes de retards doivent être interprétés en tenant compte du volume total de commandes associé à chaque mode.
+
+**Analyse des marchés et des catégories de produits**
+
+L'arbre de décomposition permet d'explorer les écarts de livraison selon les modes d'expédition, les catégories de produits et les marchés. Parmi les marchés affichés, les valeurs du retard moyen sont proches, autour de 2,5 jours pour LATAM, l'Europe et le Pacific Asia. Ces résultats décrivent les durées de retard observées et ne constituent pas une comparaison des taux de retard.
+
+L'analyse actuelle permet donc d'explorer les différences de durée de retard selon plusieurs dimensions. Une comparaison spécifique des taux de retard par marché, région et catégorie de produits reste à approfondir.
+
+**5.B. Analyse de la performance commerciale et économique**
+
+**Chiffre d'affaires et bénéfice**
+
+Le chiffre d'affaires total enregistré sur la période atteint 36 784 735 €. Le bénéfice total s'élève à 3 966 903 €. Le bénéfice moyen par ligne de commande est de 21,97 €.
+
+**Marge bénéficiaire globale**
+
+La marge bénéficiaire globale atteint 10,78 %, calculée en rapportant le bénéfice total au chiffre d'affaires total. Cet indicateur donne une vision synthétique de la rentabilité de l'activité sur la période étudiée.
+
+**Contribution des marchés aux résultats économiques**
+
+L'Europe représente la première contribution au bénéfice total, avec environ 1,17 million d'euros, soit 29,48 % du bénéfice. LATAM arrive en deuxième position avec environ 1,12 million d'euros, soit 28,32 %. Le Pacific Asia contribue à hauteur de 0,86 million d'euros (21,62 %), suivi de l'USCA avec 0,56 million (14,23 %) et de l'Afrique avec 0,25 million (6,35 %).
+
+Ces résultats montrent que l'Europe et LATAM représentent ensemble une part importante du bénéfice total enregistré.
+
+**Contribution des catégories de produits**
+
+Le graphique du bénéfice moyen par catégorie permet de comparer les résultats économiques moyens associés aux différentes catégories de produits. Les valeurs affichées apparaissent relativement proches. Il ne met donc pas en évidence, à lui seul, une différence très marquée entre les catégories.
+
+**Répartition des commandes selon les modes d'expédition et les marchés**
+
+Les visualisations permettent de comparer le nombre de commandes par mode d'expédition et par marché, ainsi que la répartition relative des modes au sein de chaque marché. Le mode d'expédition standard représente la part la plus importante des volumes observés dans les différents marchés.
+
+**Performance économique selon les modes d'expédition**
+
+Le bénéfice total varie selon les modes d'expédition. Le mode standard concentre le bénéfice total le plus élevé, suivi des modes de deuxième classe et de première classe. Cette comparaison porte sur les montants totaux : elle ne permet pas de conclure que le mode standard présente la meilleure rentabilité unitaire, car les volumes de commandes diffèrent selon les modes.
+
+**5.C. Synthèse**
+
+Cette analyse met en évidence plusieurs caractéristiques de la chaîne de distribution étudiée : des délais réels globalement supérieurs aux délais prévus, des différences de durée de livraison selon les modes d'expédition, ainsi qu'une contribution économique importante de l'Europe et de LATAM.
+
+Le modèle de données et les rapports Power BI permettent de croiser les indicateurs logistiques et économiques selon plusieurs dimensions, notamment le temps, les marchés, les catégories de produits et les modes d'expédition.
+
+Les résultats présentés décrivent les tendances et les associations observées dans le jeu de données. Ils ne permettent pas, à eux seuls, d'établir des relations de causalité entre les retards de livraison et les résultats commerciaux ou économiques.
