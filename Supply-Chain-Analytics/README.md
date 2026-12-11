@@ -245,7 +245,49 @@ Des mesures DAX sont ensuite développées pour répondre aux problématiques m�
 
 :large_blue_circle: **4.E. Création des Rapports sur PowerBI**
 
+À partir du modèle de données et des mesures DAX développées précédemment, deux pages de rapports interactifs sont créées dans Power BI Desktop.
+
+Chaque page répond à un axe d'analyse défini dans les problématiques métier du projet.
+
+**1. Analyse de la performance logistique**
+
+Cette première page est consacrée à l'analyse des volumes de commandes et de la performance des livraisons.
+
+Elle regroupe plusieurs indicateurs et visualisations permettant notamment de :
+
+Suivre l'évolution du nombre de commandes dans le temps.
+
+Comparer les délais de livraison réels aux délais prévus.
+
+Mesurer le taux de retard des livraisons.
+
+Comparer les performances selon les modes de transport.
+
+**2. Analyse de la performance commerciale et économique**
+
+La seconde page porte sur l'analyse des ventes et de la rentabilité de l'activité commerciale.
+
+Elle permet notamment de :
+
+Suivre le chiffre d'affaires et le bénéfice généré.
+
+Évaluer la marge bénéficiaire.
+
+Comparer les résultats économiques selon les marchés et les catégories de produits.
+
+Analyser la répartition des commandes entre les différents modes de transport et les marchés.
+
+Les indicateurs sont présentés sous forme de cartes KPI, de graphiques et de tableaux afin de faciliter la lecture et la comparaison des résultats. Des filtres interactifs permettent d'affiner les analyses selon les dimensions disponibles dans le modèle de données.
+
 :large_blue_circle: **4.F. Harmonisation linguistique du rapport**
+
+Afin d'assurer une lecture cohérente et accessible des rapports, une harmonisation linguistique ciblée est réalisée dans Power BI.
+
+Les titres des pages, les intitulés des indicateurs et les libellés des visualisations sont traduits en français. Les principales catégories de données utilisées dans les analyses, notamment les modes de transport et les statuts de livraison, sont également harmonisées.
+
+Les noms propres des produits et les identifiants techniques sont conservés dans leur langue d'origine afin d'éviter des transformations inutiles et de préserver la cohérence des données sources.
+
+Cette approche permet d'obtenir des rapports majoritairement francophones tout en conservant l'intégrité des informations initiales.
 
 :large_blue_circle: **5. Interprétation des données et réponse aux questions métiers**
 
