@@ -263,6 +263,10 @@ Mesurer le taux de retard des livraisons.
 
 Comparer les performances selon les modes de transport.
 
+
+<img width="1457" height="811" alt="image" src="https://github.com/user-attachments/assets/9c13fa69-edf4-4996-b903-ce1640868e6a" />
+
+
 **2. Analyse de la performance commerciale et économique**
 
 La seconde page porte sur l'analyse des ventes et de la rentabilité de l'activité commerciale.
@@ -279,11 +283,37 @@ Analyser la répartition des commandes entre les différents modes de transport 
 
 Les indicateurs sont présentés sous forme de cartes KPI, de graphiques et de tableaux afin de faciliter la lecture et la comparaison des résultats. Des filtres interactifs permettent d'affiner les analyses selon les dimensions disponibles dans le modèle de données.
 
+
+<img width="1446" height="810" alt="image" src="https://github.com/user-attachments/assets/de8f0771-5aa4-4b58-bf98-f702151e1817" />
+
+
 :large_blue_circle: **4.F. Harmonisation linguistique du rapport**
 
 Afin d'assurer une lecture cohérente et accessible des rapports, une harmonisation linguistique ciblée est réalisée dans Power BI.
 
-Les titres des pages, les intitulés des indicateurs et les libellés des visualisations sont traduits en français. Les principales catégories de données utilisées dans les analyses, notamment les modes de transport et les statuts de livraison, sont également harmonisées.
+Les titres des pages, les intitulés des indicateurs et les libellés des visualisations sont traduits en français. Les principales catégories de données utilisées dans les analyses, notamment les modes d'expédition et les statuts de livraison, sont également harmonisées dans Power Query.
+
+**Les correspondances suivantes sont appliquées :**
+
+**Modes d'expédition :**
+
+First Class : Expédition prioritaire
+
+Second Class : Expédition en deuxième classe
+
+Same Day : Expédition le jour même
+
+Standard Class : Expédition standard
+
+**Statuts de livraison :**
+
+Shipping on time : Livraison dans les temps
+
+Advance shipping : Livraison en avance
+
+Late delivery : Livraison en retard
+
+Shipping canceled : Livraison annulée
 
 Les noms propres des produits et les identifiants techniques sont conservés dans leur langue d'origine afin d'éviter des transformations inutiles et de préserver la cohérence des données sources.
 
@@ -291,8 +321,3 @@ Cette approche permet d'obtenir des rapports majoritairement francophones tout e
 
 :large_blue_circle: **5. Interprétation des données et réponse aux questions métiers**
 
-
-> [!NOTE]
->Donc coila
-
-:rocket:
