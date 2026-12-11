@@ -203,6 +203,18 @@ ADDCOLUMNS(
 
 Cette dimension permet d'analyser l'évolution des indicateurs selon différentes granularités temporelles.
 
+**Suppression des colonnes redondantes**
+
+Lors de la préparation des données dans Power Query, plusieurs colonnes d'identifiants présentant exactement les mêmes valeurs ont été identifiées. Afin d'éviter les redondances et de simplifier le modèle de données, les colonnes suivantes ont été supprimées :
+
+Order_Item_Cardprod_Id, redondante avec Product_Card_Id.
+
+Product_Category_Id, redondante avec Category_Id.
+
+Order_Customer_Id, redondante avec Customer_Id.
+
+Pour chaque paire, une seule colonne d'identification a été conservée. Cette opération permet d'alléger le modèle, de limiter les informations dupliquées et de faciliter sa compréhension et sa maintenance.
+
 **Mise en place des relations**
 
 Les quatre dimensions sont reliées à la table de faits selon des relations de type un-à-plusieurs (1:*), avec un sens de filtrage unique des dimensions vers la table de faits.
