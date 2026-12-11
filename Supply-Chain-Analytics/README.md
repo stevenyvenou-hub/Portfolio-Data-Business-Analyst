@@ -166,23 +166,54 @@ Cette étape permet de vérifier les types de données et de réaliser les trans
 
 :large_blue_circle: **4.D. Modélisation et DAX**
 
-Les données sont organisées selon un modèle en étoile composé d'une table de faits Faits_Ventes et de plusieurs tables de dimensions :
+Les données sont organisées selon un modèle en étoile composé d'une table de faits Faits_Ventes et de quatre tables de dimensions : Dim_Date, Dim_Produits, Dim_Clients et Dim_Géographie.
 
-Dim_Date
+**Création des tables de dimensions**
 
-Dim_Produits
+Les dimensions Produits, Clients et Géographie sont créées dans Power Query à partir de références de la requête source.
 
-Dim_Clients
+Cette méthode permet de sélectionner les attributs nécessaires à chaque dimension, puis de supprimer les doublons afin d'obtenir une liste de valeurs distinctes. Chaque dimension apporte ainsi un axe d'analyse spécifique :
 
-Dim_Géographie
+**Dim_Produits :** informations relatives aux produits, catégories et départements.
 
-Les dimensions sont reliées à la table de faits par des relations de type un-à-plusieurs (1:*), avec un sens de filtrage unique des dimensions vers la table de faits.
+**Dim_Clients :** informations relatives aux clients.
 
-Cette modélisation facilite l'analyse des données selon différentes perspectives : temporelle, géographique, commerciale et logistique.
+**Dim_Géographie :** informations relatives aux marchés et aux régions.
 
-Des mesures DAX sont ensuite créées afin de calculer les principaux indicateurs de performance (KPI), notamment le chiffre d'affaires, le bénéfice total, la marge bénéficiaire, les délais moyens de livraison et le taux de retard.
+**Création de la dimension temporelle**
+
+La table Dim_Date est créée directement en DAX à l'aide des fonctions CALENDAR et ADDCOLUMNS.
+
+Une plage de dates allant du 1er janvier 2015 au 31 décembre 2018 est définie. La table est ensuite amendée avec plusieurs attributs temporels : année, trimestre, numéro du mois, nom du mois, année-mois et jour de la semaine.
+
+Cette dimension permet d'analyser l'évolution des indicateurs selon différentes granularités temporelles.
+
+**Mise en place des relations**
+
+Les quatre dimensions sont reliées à la table de faits selon des relations de type un-à-plusieurs (1:*), avec un sens de filtrage unique des dimensions vers la table de faits.
+
+Cette organisation constitue un modèle en étoile qui facilite la navigation entre les données et permet de croiser les indicateurs commerciaux et logistiques selon différentes perspectives.
+
+Le modèle relationnel crée sur Power Bi est le suivant : 
 
 <img width="1169" height="801" alt="image" src="https://github.com/user-attachments/assets/5f220e97-395a-4fdf-8040-09a7dea7593c" />
+
+**Création des indicateurs DAX**
+
+Des mesures DAX sont ensuite développées pour répondre aux problématiques métier. Elles permettent notamment de calculer :
+
+:rocket: - Le nombre de commandes : Nombre de commandes = DISTINCTCOUNT(Faits_Ventes[Order_Id])
+  
+:rocket: - Le nombre de commandes en retard : Nombre de commandes en retard = CALCULATE(DISTINCTCOUNT(Faits_Ventes[Order_Id]),FILTER(Faits_Ventes, Faits_Ventes[Days_for_shipping_real] > Faits_Ventes[Days_for_shipment_scheduled]))
+  
+:rocket: - Le chiffre d'affaires : Chiffre d'affaire total = SUM(Faits_Ventes[Sales])
+
+- Le bénéfice total
+- La marge bénéficiaire
+- Les délais moyens de livraison
+- Le taux de retard
+
+
 
 
 :large_blue_circle: **4.E. Création des Rapports sur PowerBI**
