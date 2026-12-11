@@ -284,7 +284,7 @@ Analyser la répartition des commandes entre les différents modes de transport 
 Les indicateurs sont présentés sous forme de cartes KPI, de graphiques et de tableaux afin de faciliter la lecture et la comparaison des résultats. Des filtres interactifs permettent d'affiner les analyses selon les dimensions disponibles dans le modèle de données.
 
 
-<img width="1446" height="810" alt="image" src="https://github.com/user-attachments/assets/de8f0771-5aa4-4b58-bf98-f702151e1817" />
+<img width="1444" height="809" alt="image" src="https://github.com/user-attachments/assets/74c69c07-b85f-47da-8045-cf529f790c7a" />
 
 
 :large_blue_circle: **4.F. Harmonisation linguistique du rapport**
