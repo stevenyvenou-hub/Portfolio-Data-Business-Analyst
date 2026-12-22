@@ -31,7 +31,7 @@ Conception de rapports interactifs pour analyser les performances logistiques et
 
 Technologies : SQL Server · Power Query · Power BI · DAX · Jira
 
-➡️ Découvrir le projet et sa démarche d'analyse : 
+➡️ Découvrir le projet et sa démarche d'analyse : https://github.com/stevenyvenou-hub/Portfolio-Data-Business-Analyst/blob/main/Supply-Chain-Analytics/README.md
 
 🔵 **Compétences mobilisées**
 
@@ -53,10 +53,9 @@ Technologies : SQL Server · Power Query · Power BI · DAX · Jira
 
 - Création de mesures et d'indicateurs de performance
 
-- Gestion de projet
-
+- 
 - Jira, organisation du backlog, suivi des tâches
 
-**À propos de ce portfolio**
+🔵 **À propos de ce portfolio**
 
 Ce portfolio a vocation à s'enrichir progressivement avec de nouveaux projets d'analyse de données et de Business Intelligence.
