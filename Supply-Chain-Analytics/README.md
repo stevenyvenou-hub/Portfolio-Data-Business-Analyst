@@ -22,7 +22,7 @@ Les questions métiers ont été référencées et organisées dans un Backlog s
 
 <img width="1549" height="626" alt="image" src="https://github.com/user-attachments/assets/ca8986cb-fed5-47d0-a228-e6a71ecb0fc1" />
 
-Les problématiques métiers ont été structurées sous la forme de 2 "epics" intitulés "Analyse de la performance logistique" et "Analyse de la performance commerciale et économique".
+Les problématiques métiers ont été structurées sous la forme de deux "epics" intitulés "Analyse de la performance logistique" et "Analyse de la performance commerciale et économique".
 
 Au sein d'un epic, les problématiques métiers sont référencées sous la forme de tickets : 
 
@@ -73,7 +73,7 @@ La première étape consiste à créer une base de données dédiée au projet d
 <img width="723" height="255" alt="image" src="https://github.com/user-attachments/assets/7e814a04-4c04-42ed-b0b2-5243fdac8d95" />
 
 
-Après avoir tenu compte de l'aperçu des données, les fichiers de données "DataCoSupplyChainDataset" , "DescriptionDataCoSupplyChain" , "tokenized_access_logs" au format csv sont ensuite importés dans notre nouvelle base de données intitulée : "SupplyChain_Analysis".
+Après examen de l'aperçu des données, les fichiers de données "DataCoSupplyChainDataset" , "DescriptionDataCoSupplyChain" , "tokenized_access_logs" au format csv sont ensuite importés dans notre nouvelle base de données intitulée : "SupplyChain_Analysis".
 
 Les colonnes pouvant contenir des valeurs nulles sont configurées pour les autoriser lors de l'importation. Cette configuration permet de conserver les enregistrements incomplets afin de pouvoir les examiner et décider de leur traitement au cours de l'analyse.
 
@@ -153,7 +153,7 @@ FROM dbo.vw_SupplyChain_Analysis;
 
 <img width="1462" height="260" alt="image" src="https://github.com/user-attachments/assets/a31eb28c-a18d-48ee-ba2f-beb22e05250e" />
 
-:large_blue_circle: **4.C. Import des données sur Power BI et transformation via Power Query**
+:large_blue_circle: **4.C. Import des données dans Power BI et transformation via Power Query**
 
 La vue vw_SupplyChain_Analysis est ensuite importée dans Power BI Desktop via une connexion à SQL Server.
 
@@ -221,7 +221,7 @@ Les quatre dimensions sont reliées à la table de faits selon des relations de 
 
 Cette organisation constitue un modèle en étoile qui facilite la navigation entre les données et permet de croiser les indicateurs commerciaux et logistiques selon différentes perspectives.
 
-Le modèle relationnel crée sur Power Bi est le suivant : 
+Le modèle relationnel créé dans Power Bi est le suivant : 
 
 <img width="1169" height="801" alt="image" src="https://github.com/user-attachments/assets/5f220e97-395a-4fdf-8040-09a7dea7593c" />
 
@@ -233,17 +233,17 @@ Des mesures DAX sont ensuite développées pour répondre aux problématiques m�
   
 :yellow_circle: Le nombre de commandes en retard : Nombre de commandes en retard = CALCULATE(DISTINCTCOUNT(Faits_Ventes[Order_Id]),FILTER(Faits_Ventes, Faits_Ventes[Days_for_shipping_real] > Faits_Ventes[Days_for_shipment_scheduled]))
   
-:yellow_circle: Le chiffre d'affaires : Chiffre d'affaire total = SUM(Faits_Ventes[Sales])
+:yellow_circle: Le chiffre d'affaires : Chiffre d'affaires total = SUM(Faits_Ventes[Sales])
 
 :yellow_circle: Le bénéfice total : Bénéfice total = SUM(Faits_Ventes[Benefit_per_order])
 
 :yellow_circle: La marge bénéficiaire : Marge bénéficiaire = DIVIDE([Bénéfice total],[Chiffre d'affaire total])
 
-:yellow_circle: Les délais moyens de livraison : Delai réel moyen = AVERAGE(Faits_Ventes[Days_for_shipping_real])
+:yellow_circle: Les délais moyens de livraison : Délai réel moyen = AVERAGE(Faits_Ventes[Days_for_shipping_real])
 
 :yellow_circle: Le taux de retard : Taux de retard = DIVIDE(CALCULATE(COUNTROWS(Faits_Ventes), FILTER(Faits_Ventes, Faits_Ventes[Days_for_shipping_real] > Faits_Ventes[Days_for_shipment_scheduled])), COUNTROWS(Faits_Ventes))
 
-:large_blue_circle: **4.E. Création des Rapports sur PowerBI**
+:large_blue_circle: **4.E. Création des rapports dans PowerBI**
 
 À partir du modèle de données et des mesures DAX développées précédemment, deux pages de rapports interactifs sont créées dans Power BI Desktop.
 
