@@ -53,7 +53,6 @@ Technologies : SQL Server · Power Query · Power BI · DAX · Jira
 
 - Création de mesures et d'indicateurs de performance
 
-- 
 - Jira, organisation du backlog, suivi des tâches
 
 🔵 **À propos de ce portfolio**
