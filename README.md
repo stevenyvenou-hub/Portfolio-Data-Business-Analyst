@@ -1,42 +1,62 @@
-# Portfolio-Data-Business-Analyst
-Portfolio regroupant des projets d'analyse de données et de Business Intelligence, combinant analyse métier, SQL, DAX et Power BI.
+➡️ **Portfolio – Data Analyst | Business Analyst Data**
 
-L'objectif de ce portfolio est de démontrer ma capacité à exploiter des données, structurer des modèles de données, construire des indicateurs de performance et concevoir des tableaux de bord interactifs répondant à des problématiques métier.
+🔵 **Bienvenue sur mon portfolio** dédié à l'analyse de données et à la Business Intelligence.
 
-**Projet 1 : Analyse de la performance commerciale et logistique d'une chaîne de distribution**
+À ce projet, je mets en pratique mes compétences en analyse métier, SQL, Power BI et DAX, avec un objectif : transformer les données en indicateurs pertinents et en outils d'aide à la décision.
 
-**Aperçu du projet Supply Chain Analytics :**
+Ces projets illustrent les différentes étapes d'une démarche analytique, depuis la compréhension des besoins métier jusqu'à la préparation des données, leur modélisation, la création de KPI et la restitution des résultats.
+
+🔵 **Projet Supply Chain Analytics**
+
+**Analyse de la performance commerciale et logistique d'une chaîne de distribution**
+
+Objectif : exploiter des données de commandes, de livraison et de ventes afin d'étudier la performance logistique et les résultats économiques d'une chaîne de distribution.
+
+🔵 **Réalisations :**
+
+Structuration des problématiques métier et organisation du backlog avec Jira.
+
+Exploration et préparation des données avec SQL Server.
+
+Construction d'un modèle de données en étoile dans Power BI.
+
+Création de mesures DAX et d'indicateurs de performance.
+
+Conception de rapports interactifs pour analyser les performances logistiques et commerciales.
 
 <img width="1447" height="813" alt="image" src="https://github.com/user-attachments/assets/8ab1afda-9dd1-43ab-8f2d-7a74fd589a0f" />
 
 
 <img width="1444" height="809" alt="image" src="https://github.com/user-attachments/assets/ba692a46-7ff7-4384-a40b-d9870209a68e" />
 
+Technologies : SQL Server · Power Query · Power BI · DAX · Jira
 
-**Compétences techniques utilisées**
+➡️ Découvrir le projet et sa démarche d'analyse : 
 
-**Data Analytics & Business Intelligence**
+🔵 **Compétences mobilisées**
 
-Structuration des besoins métiers via Jira.
+- Recueil et structuration des besoins, problématiques métier, KPI
 
-Exploration, analyse et interprétation des données.
+- Data Analytics
 
-Définition et suivi d'indicateurs de performance (KPI).
+- Exploration, analyse et interprétation des données
 
-Conception de tableaux de bord et visualisation des données.
+- SQL
 
+- Requêtes, sélection et préparation des données, SQL Server
 
-**SQL & Modélisation**
+- Power BI
 
-SQL / SQL Server : interrogation, visualisation et manipulation des données.
+- Power Query, modélisation en étoile, rapports interactifs
 
+- DAX
 
-**Power BI**
+- Création de mesures et d'indicateurs de performance
 
-Préparation et transformation des données avec Power Query.
+- Gestion de projet
 
-Modélisation relationnelle et schéma en étoile.
+- Jira, organisation du backlog, suivi des tâches
 
-DAX : création de mesures et d'indicateurs.
+**À propos de ce portfolio**
 
-Analyse, création de rapports interactifs et restitution des résultats.
+Ce portfolio a vocation à s'enrichir progressivement avec de nouveaux projets d'analyse de données et de Business Intelligence.
