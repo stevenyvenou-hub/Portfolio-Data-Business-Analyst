@@ -10,9 +10,9 @@ Périmètre de l'analyse : le projet porte principalement sur la distribution de
 
 Les outils utilisés pour ce projet sont : 
 
-- Jira : Pour la création d'un Backlog référençant et structurant les questions métiers
-- SQL server : Pour la visualisation, la transformation et le nettoyage des données
-- Power BI Desktop : Pour la modélisation des données, la création d'indicateurs DAX et la création de rapports intéractifs
+- Jira : pour la création d'un Backlog référençant et structurant les questions métiers
+- SQL Server : pour la visualisation, la transformation et le nettoyage des données
+- Power BI Desktop : pour la modélisation des données, la création d'indicateurs DAX et la création de rapports interactifs
 
 :large_blue_circle: **2. Objectifs et problématiques métier**
 
@@ -22,13 +22,13 @@ Les questions métiers ont été référencées et organisées dans un Backlog s
 
 <img width="1549" height="626" alt="image" src="https://github.com/user-attachments/assets/ca8986cb-fed5-47d0-a228-e6a71ecb0fc1" />
 
-Les problématiques métiers ont été structurées sous la forme de 2 "EPICS" intitulés "Analyse de la performance logistique" et "Analyse de la performance commerciale et économique".
+Les problématiques métiers ont été structurées sous la forme de 2 "epics" intitulés "Analyse de la performance logistique" et "Analyse de la performance commerciale et économique".
 
-Au sein d'un EPIC, les problématiques métiers sont référencées sous la forme de tickets : 
+Au sein d'un epic, les problématiques métiers sont référencées sous la forme de tickets : 
 
 <img width="950" height="600" alt="image" src="https://github.com/user-attachments/assets/04e15f7c-596e-4ded-96d5-c0dcbf98670f" />
 
-Voici la construction d'un ticket qui comprend la description et les critères d"adaptation afin de répondre à la problématique métier posée : 
+Voici la construction d'un ticket qui comprend la description et les critères d'acceptation afin de répondre à la problématique métier posée : 
 
 <img width="954" height="366" alt="image" src="https://github.com/user-attachments/assets/cdf2df8a-858d-4acc-b98c-5d0d8e636fa1" />
 
